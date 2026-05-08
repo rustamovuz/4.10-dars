@@ -1,0 +1,20 @@
+[
+  {
+    "id": "90kwkewfe-26f4-9bc0-a75c-1242rwefew",
+    "title": "laptop pro",
+    "price": 100,
+    "quantity": 11
+  },
+  {
+    "id": "341esds-1rl9-5vc0-a75c-5c9d9fe1b700",
+    "title": "laptop pro max",
+    "price": 200,
+    "quantity": 77
+  },
+  {
+    "id": "92143jw-223f4-4cc0-a75c-5c9d9912ecsg0",
+    "title": "phone",
+    "price": 90,
+    "quantity": 200
+  }
+]

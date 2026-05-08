@@ -1,0 +1,16 @@
+[
+    {
+        "id": "90q8u432-32dd-34t77-aa32-7505e82342d8",
+        "username": "rustamovuz",
+        "email": "nodirbekrustamov771@gamil.com",
+        "role": "admin",
+        "password": "$2b$10$1XsgWp/ERxDf30NDpWIMH.cu3FVjW2uW3WKYGCXn2SFtZvPvNiPtW"
+    },
+    {
+        "id": "688b4d1e-0732-41c5-96d1-b5fe7b3d3882",
+        "username": "fedya",
+        "email": "fedya@gmail.com",
+        "role": "user",
+        "password": "$2b$10$yP64Vh3oEM4HRCg3fTfkV.doKmj3mAlAJ9xa4G9jU8/ftMOv99c9K"
+    }
+]
